@@ -1,6 +1,6 @@
 # AntennaPod Mobile Testing
 
-A structured mobile testing project for [AntennaPod](https://github.com/AntennaPod/AntennaPod) — an open-source podcast manager (MIT license).
+A structured mobile testing project for [AntennaPod](https://github.com/AntennaPod/AntennaPod) — an open-source podcast manager (GPL-3.0).
 
 ## Overview
 
@@ -31,7 +31,7 @@ antennapod-mobile-testing/
 ├── .gitattributes
 ├── .github/                     # CI workflow
 ├── app-under-test/              # Application source code under test
-│   └── antennapod/              # AntennaPod Android source (MIT license)
+│   └── antennapod/              # AntennaPod Android source (GPL-3.0)
 │       └── app/src/
 │           ├── androidTest/java/de/danoeh/antennapod/
 │           │   ├── espresso/    # Espresso UI tests
@@ -88,4 +88,10 @@ See `AI-GUIDE.md` for test writing patterns. See `test-docs/plans/test-case-plan
 - **Build Flavor**: `play` (Google Play) or `free` (F-Droid)
 - **Min SDK**: 23
 - **Language**: Java (core) + Kotlin
-- **License**: GPL-3.0
+- **License**: [GPL-3.0](app-under-test/antennapod/LICENSE)
+
+## License
+
+- **This project** (everything outside `app-under-test/`) is licensed under the [MIT License](LICENSE), Copyright (c) 2026 Tianyu Yao, Jianheng Sun, Yuanbing Wang, Xintao Wang.
+- **App under test**: the AntennaPod source in [`app-under-test/antennapod/`](app-under-test/antennapod/) is a separate work, Copyright (c) AntennaPod contributors, licensed under [GPL-3.0](app-under-test/antennapod/LICENSE). The MIT license does not apply to it.
+- **Third-party dependencies** keep their own licenses.
